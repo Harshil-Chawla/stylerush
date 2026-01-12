@@ -2,6 +2,28 @@
     text-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
 }
 
+/* Light Theme Overrides */
+.light-theme .highlight {
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .series-card h1 {
+    color: #000;
+}
+
+.light-theme .series-card button {
+    background-color: #000;
+    color: #fff;
+}
+
+.light-theme .series-card button:hover {
+    background-color: #DA291C;
+}
+
+.light-theme .bg-dunks::before {
+    background-color: transparent;
+}
+
 .series-collection {
     display: flex;
     justify-content: space-evenly;
