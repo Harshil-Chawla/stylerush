@@ -15,10 +15,6 @@
     --secondary-bg: #f0f0f0;
 }
 
-.light-theme .logo {
-    filter: invert(1);
-}
-
 .light-theme .btn-shop {
     background-color: #000;
     color: #fff;
@@ -32,6 +28,34 @@
 .light-theme .hero-para {
     color: #444;
 }
+
+.light-theme .brand-spotlight {
+    background-color: var(--bg-color);
+}
+
+.light-theme .spotlight-content {
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.5), transparent);
+}
+
+.light-theme .spotlight-content h3 {
+    color: #000;
+    text-shadow: none;
+}
+
+.light-theme .spotlight-content p {
+    color: #333;
+}
+
+.light-theme .btn-spotlight {
+    background: #000;
+    color: #fff;
+}
+
+.light-theme .btn-spotlight:hover {
+    background: #DA291C;
+    color: #fff;
+}
+
 
 * {
     margin: 0px;
